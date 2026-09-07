@@ -1,5 +1,3 @@
-# LC1470 and LC1929 Solutions
-
 Date of Resolution: 07 September 2026
 
 ## 1) LC1470 - Shuffle the Array
