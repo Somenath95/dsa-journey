@@ -44,7 +44,48 @@ This produced the required alternating order without disturbing the original dat
 
 ---
 
-## 2) LC1929 - Concatenation of Array
+## 2) LC1480 - Running Sum of 1D Array
+
+Class: `LC1480_RunningSum1DArray`
+
+### Problem Statement
+Given an array `nums`, we define a running sum as:
+
+- `runningSum[i] = sum(nums[0] ... nums[i])`
+
+Return the running sum of `nums`.
+
+### Example
+Input:
+`nums = [1,2,3,4]`
+
+Output:
+`[1,3,6,10]`
+
+Explanation:
+- Running sum is calculated as:
+  - `[1]`
+  - `[1 + 2]`
+  - `[1 + 2 + 3]`
+  - `[1 + 2 + 3 + 4]`
+
+### Algorithm Name
+Prefix Sum
+
+### Approach Used
+I created a result array `sol` of the same length. The first element is assigned directly as `arr[0]`, and then each subsequent element is computed as:
+
+- `sol[i] = sol[i - 1] + arr[i]`
+
+This keeps a cumulative total while traversing the array once.
+
+### Time and Space Complexity
+- Time Complexity: `O(n)`
+- Space Complexity: `O(n)`
+
+---
+
+## 3) LC1929 - Concatenation of Array
 
 Class: `LC1929_ConcatenationArray`
 
@@ -77,4 +118,4 @@ This copies each value into both halves of the result array.
 
 ---
 
-These two solutions are implemented in the Java classes located in `src/arrays/basic` and are solved using an efficient linear traversal approach.
+These solutions are implemented in the Java classes located in `src/arrays/basic` and follow an efficient linear traversal approach.
