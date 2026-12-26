@@ -3,7 +3,7 @@ package arrays.basic;
 import java.util.Arrays;
 import java.util.Objects;
 
-public class ShuffleTheArray {
+public class LC1470_ShuffleTheArray {
 
     //Leetcode #1470
 
